@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large local assets: do not commit datasets, model weights, or raw experiment dumps.
+data/
+datasets/
+weights/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.engine
+raw_outputs/
+MMOT-dataset/
+MMOT-main/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

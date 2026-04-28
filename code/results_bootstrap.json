@@ -1,0 +1,260 @@
+{
+  "experiment_type": "mmot_tracking_comparison",
+  "primary_metric": 61.482,
+  "best_condition": "rs2_mainline_soft_birth_fullval_hires1536_tile_m50",
+  "condition_order": [
+    "botsort_fullval",
+    "botsort_fullval_hires1536_tile_m50",
+    "rs2_mainline_soft_birth_fullval_hires1536_tile_m50"
+  ],
+  "conditions": {
+    "botsort_fullval": {
+      "preset": "botsort_fullval",
+      "tracker": "botsort",
+      "experiment_name": "botsort_fullval",
+      "hypothesis": "baseline",
+      "innovation": "baseline",
+      "description": "Verified MMOT full-validation result for BoT-SORT baseline used as external baseline context.",
+      "summary_csv": "<MMOT_ROOT>/exp/botsort/botsort_fullval/eval/cls_comb_det_av_summary.txt",
+      "metrics": {
+        "HOTA": 60.746,
+        "IDF1": 69.489,
+        "MOTA": 59.421,
+        "IDs": 16505,
+        "Frag": 6598,
+        "primary_metric": 60.746
+      },
+      "primary_metric": 60.746,
+      "seeds_run": 1
+    },
+    "botsort_fullval_hires1536_tile_m50": {
+      "preset": "botsort_fullval_hires1536_tile_m50",
+      "tracker": "botsort",
+      "experiment_name": "botsort_fullval_hires1536_tile_m50",
+      "hypothesis": "detector_side_enhancement",
+      "innovation": "hires_tiled_detector",
+      "description": "Verified MMOT full-validation result for BoT-SORT + hi-res tiled detector used as external baseline context.",
+      "summary_csv": "<MMOT_ROOT>/exp/botsort/botsort_fullval_hires1536_tile_m50/eval/cls_comb_det_av_summary.txt",
+      "metrics": {
+        "HOTA": 61.457,
+        "IDF1": 70.608,
+        "MOTA": 60.952,
+        "IDs": 16463,
+        "Frag": 6042,
+        "primary_metric": 61.457
+      },
+      "primary_metric": 61.457,
+      "seeds_run": 1
+    },
+    "rs2_mainline_soft_birth_fullval_hires1536_tile_m50": {
+      "preset": "rs2_mainline_soft_birth_fullval_hires1536_tile_m50",
+      "tracker": "rsbotpp",
+      "experiment_name": "rs2_mainline_soft_birth_fullval_hires1536_tile_m50",
+      "hypothesis": "detector_tracker_collaboration",
+      "innovation": "h2_h3_soft_birth_mainline",
+      "description": "Verified MMOT full-validation result for Final H2 + H3 soft birth used as external baseline context.",
+      "summary_csv": "<MMOT_ROOT>/exp/rsbotpp/rs2_mainline_soft_birth_fullval_hires1536_tile_m50/eval/cls_comb_det_av_summary.txt",
+      "metrics": {
+        "HOTA": 61.482,
+        "IDF1": 70.707,
+        "MOTA": 61.119,
+        "IDs": 15101,
+        "Frag": 5688,
+        "primary_metric": 61.482
+      },
+      "primary_metric": 61.482,
+      "seeds_run": 1
+    },
+    "sort_fullval": {
+      "preset": "sort_fullval",
+      "tracker": "sort",
+      "experiment_name": "sort_fullval",
+      "hypothesis": "external_baseline_context",
+      "innovation": "published_tracker_baseline_context",
+      "description": "Verified MMOT full-validation result for SORT used as external baseline context.",
+      "summary_csv": "<MMOT_ROOT>/exp/sort/sort/eval/cls_comb_det_av_summary.txt",
+      "metrics": {
+        "HOTA": 35.059,
+        "IDF1": 33.716,
+        "MOTA": 25.698,
+        "IDs": 9398,
+        "Frag": 4623,
+        "primary_metric": 35.059
+      },
+      "primary_metric": 35.059,
+      "seeds_run": 1
+    },
+    "ocsort_fullval": {
+      "preset": "ocsort_fullval",
+      "tracker": "ocsort",
+      "experiment_name": "ocsort_fullval",
+      "hypothesis": "external_baseline_context",
+      "innovation": "published_tracker_baseline_context",
+      "description": "Verified MMOT full-validation result for OC-SORT used as external baseline context.",
+      "summary_csv": "<MMOT_ROOT>/exp/ocsort/ocsort/eval/cls_comb_det_av_summary.txt",
+      "metrics": {
+        "HOTA": 37.539,
+        "IDF1": 36.948,
+        "MOTA": 27.49,
+        "IDs": 9592,
+        "Frag": 5009,
+        "primary_metric": 37.539
+      },
+      "primary_metric": 37.539,
+      "seeds_run": 1
+    },
+    "bytetrack_fullval": {
+      "preset": "bytetrack_fullval",
+      "tracker": "bytetrack",
+      "experiment_name": "bytetrack_fullval",
+      "hypothesis": "external_baseline_context",
+      "innovation": "published_tracker_baseline_context",
+      "description": "Verified MMOT full-validation result for ByteTrack used as external baseline context.",
+      "summary_csv": "<MMOT_ROOT>/exp/bytetrack/bytetrack/eval/cls_comb_det_av_summary.txt",
+      "metrics": {
+        "HOTA": 46.084,
+        "IDF1": 46.779,
+        "MOTA": 37.876,
+        "IDs": 11268,
+        "Frag": 10160,
+        "primary_metric": 46.084
+      },
+      "primary_metric": 46.084,
+      "seeds_run": 1
+    }
+  },
+  "comparisons": {
+    "vs_baseline": {
+      "baseline": "botsort_fullval",
+      "detector_upgrade": {
+        "target": "botsort_fullval_hires1536_tile_m50",
+        "delta_HOTA": 0.711,
+        "delta_IDF1": 1.119,
+        "delta_MOTA": 1.531,
+        "delta_IDs": -42,
+        "delta_Frag": -556
+      },
+      "final_method": {
+        "target": "rs2_mainline_soft_birth_fullval_hires1536_tile_m50",
+        "delta_HOTA": 0.736,
+        "delta_IDF1": 1.218,
+        "delta_MOTA": 1.698,
+        "delta_IDs": -1404,
+        "delta_Frag": -910
+      }
+    },
+    "incremental_tracker_gain": {
+      "baseline": "botsort_fullval_hires1536_tile_m50",
+      "target": "rs2_mainline_soft_birth_fullval_hires1536_tile_m50",
+      "delta_HOTA": 0.025,
+      "delta_IDF1": 0.099,
+      "delta_MOTA": 0.167,
+      "delta_IDs": -1362,
+      "delta_Frag": -354,
+      "interpretation": "Tracker-side gains are small on headline accuracy but strong on identity continuity."
+    },
+    "supplementary_sweeps": {
+      "merge_iou_subset10": "m45 is only +0.005 HOTA over m50; not worth a new fullval run.",
+      "conf_overlap_subset10": "conf/overlap sweeps show no meaningful upside; conf=0.15 is worse.",
+      "tracker_threshold_subset10": "match075 is worse; buffer45, low005, new064, and new072 are identical to baseline."
+    }
+  },
+  "metadata": {
+    "domain": "computer-vision",
+    "subdomain": "remote-sensing multi-object tracking",
+    "dataset": "<MMOT_DATASET_ROOT>",
+    "repo_root": "<MMOT_ROOT>",
+    "metric_name": "primary_metric",
+    "metric_source": "TrackEval cls_comb_det_av HOTA",
+    "generated_at": "2026-04-25T16:56:51+00:00",
+    "bootstrapped_for_stage14": true,
+    "claim_boundary": "Detector-side hires tiled inference drives the main headline gains; tracker-side H2 + H3 soft birth mainly improves IDs/Frag.",
+    "source_files": [
+      "<MMOT_ROOT>/TrackByDetection/association/fullval_hires_mainline_summary_zh.md",
+      "<MMOT_ROOT>/TrackByDetection/association/fullval_hires_perseq_diagnostic_zh.md",
+      "<MMOT_ROOT>/TrackByDetection/association/hires_merge_sweep_subset10_summary_zh.md",
+      "<MMOT_ROOT>/TrackByDetection/association/hires_conf_overlap_sweep_subset10_summary_zh.md",
+      "<MMOT_ROOT>/TrackByDetection/association/rs_tracker_sweep_subset10_summary_zh.md"
+    ]
+  },
+  "source_files": [
+    "<MMOT_ROOT>/exp/sort/sort/eval/cls_comb_det_av_summary.txt",
+    "<AUTORESEARCHCLAW_ROOT>/artifacts/rc-20260425-165651-821f96/stage-14/external_baseline_summary.csv",
+    "<MMOT_ROOT>/exp/ocsort/ocsort/eval/cls_comb_det_av_summary.txt",
+    "<MMOT_ROOT>/exp/bytetrack/bytetrack/eval/cls_comb_det_av_summary.txt",
+    "<MMOT_ROOT>/exp/botsort/botsort_fullval/eval/cls_comb_det_av_summary.txt",
+    "<MMOT_ROOT>/exp/botsort/botsort_fullval_hires1536_tile_m50/eval/cls_comb_det_av_summary.txt",
+    "<MMOT_ROOT>/exp/rsbotpp/rs2_mainline_soft_birth_fullval_hires1536_tile_m50/eval/cls_comb_det_av_summary.txt",
+    "<AUTORESEARCHCLAW_ROOT>/artifacts/rc-20260425-165651-821f96/stage-14/runtime_cost_summary.csv",
+    "<MMOT_ROOT>/TrackByDetection/association/logs/detector_fullval_hires_m50_20260425-234454.log",
+    "<MMOT_ROOT>/TrackByDetection/association/logs/fullval_hires_m50_tracking_20260425-235016.log"
+  ],
+  "runtime_cost_summary": {
+    "MMOT full-validation sequences": {
+      "item": "MMOT full-validation sequences",
+      "value": 50,
+      "unit": "sequences",
+      "source": "dataset directory count"
+    },
+    "MMOT full-validation frames": {
+      "item": "MMOT full-validation frames",
+      "value": 5466,
+      "unit": "frames",
+      "source": "dataset npy count"
+    },
+    "Native frame size": {
+      "item": "Native frame size",
+      "value": "900x1200",
+      "unit": "pixels",
+      "source": "dataset npy shape"
+    },
+    "Tile window": {
+      "item": "Tile window",
+      "value": 1280,
+      "unit": "pixels",
+      "source": "detector config"
+    },
+    "Tile overlap": {
+      "item": "Tile overlap",
+      "value": 256,
+      "unit": "pixels",
+      "source": "detector config"
+    },
+    "Mean tiles per frame": {
+      "item": "Mean tiles per frame",
+      "value": 1.0,
+      "unit": "tiles/frame",
+      "source": "computed from frame size and tile config"
+    },
+    "Total tile evaluations": {
+      "item": "Total tile evaluations",
+      "value": 5466,
+      "unit": "detector calls",
+      "source": "computed from frame count and tile count"
+    },
+    "Hi-res detector elapsed": {
+      "item": "Hi-res detector elapsed",
+      "value": 252.0,
+      "unit": "seconds",
+      "source": "detector_fullval_hires_m50_20260425-234454.log tqdm sum"
+    },
+    "Hi-res detector throughput": {
+      "item": "Hi-res detector throughput",
+      "value": 21.69,
+      "unit": "frames/second",
+      "source": "5466 frames / 252.0 seconds"
+    },
+    "Final tracking evaluation elapsed": {
+      "item": "Final tracking evaluation elapsed",
+      "value": 16.76,
+      "unit": "seconds",
+      "source": "fullval_hires_m50_tracking_20260425-235016.log"
+    },
+    "Final tracking evaluation throughput": {
+      "item": "Final tracking evaluation throughput",
+      "value": 326.134,
+      "unit": "frames/second",
+      "source": "5466 frames / 16.76 seconds"
+    }
+  }
+}
